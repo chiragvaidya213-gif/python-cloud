@@ -3,7 +3,7 @@ def db_get_connection():
     db=mysql.connector.connect(
         host="localhost",
         user="root",
-        password="root",
+        password="root",       
         database="dsa",
         port=3306
     )
